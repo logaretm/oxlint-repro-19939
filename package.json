@@ -1,0 +1,13 @@
+{
+  "name": "oxlint-repro-19939",
+  "private": true,
+  "scripts": {
+    "lint": "oxlint instrumentation-client.ts"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "^10.43.0"
+  },
+  "devDependencies": {
+    "oxlint": "latest"
+  }
+}
